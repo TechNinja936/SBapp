@@ -1,0 +1,44 @@
+{
+  "expo": {
+    "name": "Gabby's Style Studio",
+    "slug": "gabbys-style-studio",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "gabbysstylestudio",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#FBF1E1",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FBF1E1"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.gabbysstylestudio.app"
+    },
+    "android": {
+      "package": "com.gabbysstylestudio.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#FBF1E1",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "Gabby's Style Studio saves the looks you create to your photo library.",
+          "savePhotosPermission": "Gabby's Style Studio saves the looks you create to your photo library.",
+          "isAccessMediaLocationEnabled": false
+        }
+      ]
+    ]
+  }
+}
